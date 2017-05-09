@@ -1,2 +1,3 @@
-image::git@github.com:Yuanlie/The-Beginn.git[all]
+
 Welcome to the The-Beginn wiki!
+![](git@github.com:Yuanlie/The-Beginn.git)
