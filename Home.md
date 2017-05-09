@@ -2,4 +2,4 @@
 Welcome to the The-Beginn wiki!
 
 ![](git@github.com:Yuanlie/The-Beginn.git)
-![](http://git@github.com:Yuanlie/The-Beginn/Photos/1.png)
+![](git@github.com:Yuanlie/The-Beginn.git/Photos/1.png)
