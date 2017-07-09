@@ -1,6 +1,6 @@
 # Name des Reviewers
 
-Lie YUan
+Lie Yuan
 
 # Name des Entwicklers
 
