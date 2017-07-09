@@ -8,4 +8,4 @@
 3.mit command if(millis()<60000) die Anforderung realisieren.
 
 # A08:Wie kann der Spiel interessant werden.
-
+Bevor der Spiel beginnt,wird etwas auf LCD gezeigt.(zB:3!,2!,1!,read go!)
