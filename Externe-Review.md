@@ -20,3 +20,4 @@ commit af0d479ada3e0603e6b1dfd82ecd2efbd550b4ab
 
 # Reviewergebnisse
 
+Die dritte if-Funktion soll  korrigiert werden.Da soll man "else" benutzen,damit "if" mit "else" zusammenkonbiniert wird.
