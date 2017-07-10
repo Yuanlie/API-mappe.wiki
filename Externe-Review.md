@@ -16,8 +16,8 @@ commit af0d479ada3e0603e6b1dfd82ecd2efbd550b4ab
 
 # Untersuchte Funktionalität
 
-
+Messung der Helligkeit und automatisch Anmachen des Lichts.
 
 # Reviewergebnisse
 
-Die dritte if-Funktion soll  korrigiert werden.Da soll man "else" benutzen,damit "if" mit "else" zusammenkonbiniert wird.
+Das Pragramm kann richtig die Helligkeit abmessen und Die Rollung kann automatisch runterfallen.
