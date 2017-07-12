@@ -18,7 +18,7 @@ Fun-Spiel
 ## Beschreibung des Fehlers
 Auf LCD wird kein "DANCE" vor dem Beginn des Spieles gezeigt.
 ## Wie ist der Fehler zu reproduzieren.
-commit defe49b4879512fb97dd409e3dc4ed1b09865355
+commit bab660d155278674550cd6c71ca7ad0094d96f0a
 
 
 ZB:Kommand lcd.print("Dance! xwyz!"); Also muss das Zeichen "" da sein.
