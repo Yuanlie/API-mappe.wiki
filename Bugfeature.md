@@ -6,7 +6,7 @@ Die Kontroll das Programms
 ## Beschreibung des Fehlers
 Auf LCD wird kein Count-down,sondern die Vergrößerung der Zahl gezeigt.
 ## Wie ist der Fehler zu reproduzieren.
-commit 479b78320a65cad24abffcd73d6fd03286e402c5
+commit 184c31dc97aa19912f3b598f6b701ff2d345a6e1
 
 
 kommand if (millis() < minutes) benutzen.
