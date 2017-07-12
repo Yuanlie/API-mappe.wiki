@@ -9,7 +9,7 @@ Auf LCD wird kein Count-down,sondern die Vergrößerung der Zahl gezeigt.
 commit 479b78320a65cad24abffcd73d6fd03286e402c5
 
 
-kommand if (millis() < minutes * 1) benutzen.
+kommand if (millis() < minutes) benutzen.
 # Bug2
 ## Autor
 Lie Yuan
