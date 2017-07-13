@@ -1,2 +1,2 @@
 
-Welcome to the The-Beginn wiki!
+Welcome to the API-mappe wiki!
